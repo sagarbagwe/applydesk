@@ -1,0 +1,52 @@
+<!doctype html><meta charset="utf-8" />
+<style>
+  body {
+    width: 300px;
+    padding: 14px;
+    color: #123740;
+    font: 14px system-ui;
+  }
+  input,
+  button {
+    border: 1px solid #ccc;
+    padding: 8px;
+    margin: 4px 0;
+    border-radius: 6px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  button {
+    background: #087f6c;
+    color: white;
+    cursor: pointer;
+  }
+  #clear {
+    background: white;
+    color: #087f6c;
+  }
+</style>
+<h2>Applydesk</h2>
+<p id="site"></p>
+<form>
+  <input name="first" placeholder="First name" /><input
+    name="last"
+    placeholder="Last name"
+  /><input name="email" type="email" placeholder="Email" /><input
+    name="phone"
+    placeholder="Phone"
+  /><input name="linkedin" type="url" placeholder="LinkedIn URL" /><input
+    name="github"
+    type="url"
+    placeholder="GitHub URL"
+  /><label
+    >Optional résumé PDF<input id="pdf" type="file" accept="application/pdf"
+  /></label>
+  <p>
+    Filling shares these details with the current site. Review before
+    submitting. Contact fields stay in this browser session.
+  </p>
+  <button>Fill blank fields</button>
+</form>
+<button id="clear">Clear saved fields</button>
+<p role="status"></p>
+<script src="popup.js"></script>
